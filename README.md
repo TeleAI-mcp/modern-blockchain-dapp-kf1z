@@ -1,2 +1,3 @@
-# modern-blockchain-dapp-kf1z
-Automated issue comment bot repository for blockchain dapp
+# Modern Blockchain Dapp Kf1Z
+
+Automated issue comment bot repository.
